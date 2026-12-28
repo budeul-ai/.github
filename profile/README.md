@@ -9,7 +9,7 @@
   <tr>
     <td align="center"><a href="https://github.com/budeul-ai/budeul-ade"><img src="https://raw.githubusercontent.com/budeul-ai/budeul-ade/main/src/dashboard/ade.svg" alt="budeul ADE" width="40" height="40"></a></td>
     <td><strong><a href="https://github.com/budeul-ai/budeul-ade">budeul&nbsp;ADE</a></strong></td>
-    <td>An MCP-native development environment for coding agents.</td>
+    <td>An MCP-native Agent Development Environment (ADE) for coding agents.</td>
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/budeul-ai/budeul-browser"><img src="https://raw.githubusercontent.com/budeul-ai/budeul-browser/main/packaging/desktop/icon.svg" alt="budeul Browser" width="40" height="40"></a></td>
