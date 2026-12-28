@@ -4,8 +4,12 @@
 
 <h1 align="center">budeul AI</h1>
 
-<p align="center">
-  <a href="https://github.com/budeul-ai">Projects</a> ·
-  <a href="brand/budeul-ai.svg">SVG logo</a> ·
-  <a href="brand/budeul-ai.png">PNG logo (1024 × 1024)</a>
-</p>
+## Logos
+
+| Preview | Logo | SVG | PNG · 1024 × 1024 |
+| :---: | --- | --- | --- |
+| <img src="brand/budeul-ai.svg" alt="" width="48"> | [budeul AI](https://github.com/budeul-ai) · Light | [SVG](https://raw.githubusercontent.com/budeul-ai/.github/main/brand/budeul-ai.svg) | [PNG](https://raw.githubusercontent.com/budeul-ai/.github/main/brand/budeul-ai.png) |
+| <img src="brand/budeul-ai-dark.svg" alt="" width="48"> | [budeul AI](https://github.com/budeul-ai) · Dark | [SVG](https://raw.githubusercontent.com/budeul-ai/.github/main/brand/budeul-ai-dark.svg) | [PNG](https://raw.githubusercontent.com/budeul-ai/.github/main/brand/budeul-ai-dark.png) |
+| <img src="brand/stonetread.svg" alt="" height="48" width="43"> | [StoneTread](https://github.com/budeul-ai/stonetread) | [SVG](https://raw.githubusercontent.com/budeul-ai/.github/main/brand/stonetread.svg) | [PNG](https://raw.githubusercontent.com/budeul-ai/.github/main/brand/stonetread.png) |
+| <img src="brand/budeul-ade.svg" alt="" width="48"> | [budeul ADE](https://github.com/budeul-ai/budeul-ade) | [SVG](https://raw.githubusercontent.com/budeul-ai/.github/main/brand/budeul-ade.svg) | [PNG](https://raw.githubusercontent.com/budeul-ai/.github/main/brand/budeul-ade.png) |
+| <img src="brand/budeul-browser.svg" alt="" width="48"> | [budeul Browser](https://github.com/budeul-ai/budeul-browser) | [SVG](https://raw.githubusercontent.com/budeul-ai/.github/main/brand/budeul-browser.svg) | [PNG](https://raw.githubusercontent.com/budeul-ai/.github/main/brand/budeul-browser.png) |
