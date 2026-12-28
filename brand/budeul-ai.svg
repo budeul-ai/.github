@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">budeul AI</title>
+  <defs>
+    <linearGradient id="mint" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset=".62" stop-color="#f6fff9"/>
+      <stop offset="1" stop-color="#dff6eb"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1=".25" y1="1" x2=".75" y2="0">
+      <stop stop-color="#03c75a"/>
+      <stop offset="1" stop-color="#69f9a7"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#mint)"/>
+  <g transform="translate(64 64) scale(1.08) translate(-64 -64)">
+    <path d="M80 19 74 70 48 109 54 58Z" fill="url(#leaf)"/>
+    <path d="M80 19 64 64 48 109 54 58Z" fill="#03c75a"/>
+  </g>
+</svg>

@@ -1,4 +1,4 @@
-## budeul AI
+<h2><img src="https://raw.githubusercontent.com/budeul-ai/.github/main/brand/budeul-ai.svg" alt="" width="36" height="36" align="absmiddle"> budeul AI</h2>
 
 <table>
   <tr>
